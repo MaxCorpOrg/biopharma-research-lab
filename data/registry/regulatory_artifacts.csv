@@ -1,0 +1,16 @@
+artifact_id,subject,artifact_type,identifier,owner_or_operator,status,source_id,notes
+REG-001,LipoLong,trademark,LIPOLONG,"ООО ""СИНТЕТИК БИОТЕКНОЛОДЖИ""",captured,SRC-006,Trademark date 2023-12-05
+REG-002,Soma Long,trademark,SOMA LONG,"ООО ""СИНТЕТИК БИОТЕКНОЛОДЖИ""",captured,SRC-007,Trademark date 2023-12-05
+REG-003,Madcore,trademark,MADCORE,Султанов Гамид Владимирович,captured,SRC-014,Trademark date 2024-05-15
+REG-004,Madcore,declaration_link,ЕАЭС N RU Д-RU.РА02.В.30619/24,"madcore.org site layer / ИП Магомедов Тимур Абдулгаджиевич",link_captured,SRC-011,Official product page exposes declaration link but the official registry card was not archived from this environment during this pass
+REG-005,Somalong,TU_claim,ТУ 20.42.15-004-03842604-2022,Unconfirmed manufacturer in this pass,claim_captured,SRC-009,Commercial page claim
+REG-006,Madcore,TU_claim,ТУ 20.42.15-001-42907932-2023,Unconfirmed manufacturer in this pass,claim_captured,SRC-013,Commercial page claim
+REG-007,LipoLong,company_link,ИНН 9710015505,"ООО ""СИНТЕТИК БИОТЕКНОЛОДЖИ""",captured,SRC-004,Open contact page entity mapping
+REG-008,Madcore,seller_page,ОГРНИП 325050000139584,ИП Магомедов Тимур Абдулгаджиевич,captured,SRC-034,Public offer names seller and provides seller реквизиты
+REG-009,Madcore,privacy_operator_page,ИП Магомедов Тимур Абдулгаджиевич,ИП Магомедов Тимур Абдулгаджиевич,captured,SRC-012,Privacy page names the personal-data operator
+REG-010,Madcore,advertising_consent_page,"ИНН 057301769690 / ОГРНИП 325050000139584",ИП Магомедов Тимур Абдулгаджиевич,captured,SRC-035,Advertising-consent page repeats the same operator identity
+REG-011,Madcore,person_registry,"ИНН 057301769690 / ОГРНИП 325050000139584",ИП Магомедов Тимур Абдулгаджиевич,captured,SRC-036,RBC profile shows registration 2025-08-13 and internet-retail activity
+REG-012,LipoLong,seller_page,"ООО ""СИНТЕТИК БИОТЕКНОЛОДЖИ""","ООО ""СИНТЕТИК БИОТЕКНОЛОДЖИ""",captured,SRC-037,Offer page names the company as seller for lipolong.ru
+REG-013,LipoLong,privacy_operator_wording,"Хаджиев Тимерлан Абдулаевич or ООО ""СИНТЕТИК БИОТЕКНОЛОДЖИ""",lipolong.ru privacy layer,anomalous,SRC-038,Operator wording is mixed and should be clarified before it is treated as a clean identity statement
+REG-014,Synthetic Biotechnology,contact_page,"ул. Тверская, д. 14/1, 1st Floor, Moscow, 125009",synbiotech.net corporate layer,captured,SRC-039,Public contact page lists corporate contact point
+REG-015,Synthetic Biotechnology,company_registry,"ОГРН 1167746739621 / ИНН 9710015505","ООО ""СИНТЕТИК БИОТЕКНОЛОДЖИ""",captured,SRC-005,RBC company profile lists OKVED 72.11 and Khadzhiev as director/founder

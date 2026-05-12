@@ -1,0 +1,15 @@
+comparator_id,name,category,program,status,priority,owner,rationale
+CMP-001,PDBSN,peptide_reference,peptides,active,critical,Translational Biology,Lead comparator for LipoLong hypothesis
+CMP-002,Oxidized PDBSN,peptide_reference,peptides,active,high,Translational Biology,Controls for methionine oxidation interpretation
+CMP-003,Scrambled PDBSN,control_reference,peptides,active,medium,Translational Biology,Sequence-specific control comparator
+CMP-004,AOD9604,gh_fragment,growth-hormone-axis,active,high,Scientific Direction,Fragment-class comparator for Somalong line
+CMP-005,hGH 176-191,gh_fragment,growth-hormone-axis,active,high,Scientific Direction,Fragment-class comparator for Somalong line
+CMP-006,hGH 177-191,gh_fragment,growth-hormone-axis,active,high,Scientific Direction,Fragment-class comparator for Somalong line
+CMP-007,Ipamorelin,secretagogue,growth-hormone-axis,active,medium,Scientific Direction,Secretagogue-class comparator
+CMP-008,GHRP-6,secretagogue,growth-hormone-axis,active,medium,Scientific Direction,Secretagogue-class comparator
+CMP-009,Sermorelin,secretagogue,growth-hormone-axis,active,medium,Scientific Direction,Secretagogue-class comparator
+CMP-010,Recombinant hGH,protein_reference,growth-hormone-axis,active,high,Scientific Direction,GH-class reference for broad classification
+CMP-011,Somatrogon,extended_gh_reference,growth-hormone-axis,active,medium,Scientific Direction,Extended GH analog class reference
+CMP-012,Somavaratan,extended_gh_reference,growth-hormone-axis,active,medium,Scientific Direction,Large GH-fusion reference class
+CMP-013,Deoxycholate,lipolytic_exclusion,molecule-discovery,active,medium,Molecule Discovery,Exclude fast membrane-disruptive class if needed
+CMP-014,Phosphatidylcholine/deoxycholate class,lipolytic_exclusion,molecule-discovery,active,medium,Molecule Discovery,Exclude common classical injectable-lipolytic class

@@ -1,0 +1,19 @@
+task_id,workstream,priority,status,owner,deliverable,blocked_by,next_action,due_window,notes
+TASK-001,WS-A,critical,active,Operations and Supply,LipoLong sample inventory record,,Capture source lot and package images,immediate,Start from original sample traceability
+TASK-002,WS-A,critical,active,Translational Biology,PDBSN comparator set definition,,Confirm first-pass comparator list,immediate,Include oxidized form decision
+TASK-003,WS-A,high,planned,Data and Bioinformatics,Analytical brief for LipoLong,Sample metadata and comparator list,Draft brief from template,near-term,Support targeted comparison
+TASK-004,WS-B,high,active,Scientific Direction,Somalong classification brief,,Separate protein-vs-peptide classification paths,near-term,Do not assume GH class up front
+TASK-005,WS-B,high,planned,Operations and Supply,Somalong and Madcore label dossier,Original units or scanned labels,Collect labels and declarations,near-term,Feeds regulatory and evidence tracks
+TASK-006,WS-C,high,planned,Quality and Compliance,Regulatory artifact register,Document copies and label captures,Create declaration and TU log,near-term,Track entities and legal status
+TASK-007,WS-D,medium,active,Data and Bioinformatics,Comparator registry maintenance,,Keep comparator panel updated,ongoing,Supports both main workstreams
+TASK-008,WS-D,medium,planned,Scientific Direction,Landscape note on GH fragment classes,Comparator shortlist,Write evidence note,near-term,Context for Somalong interpretation
+TASK-009,WS-A,medium,planned,Data and Bioinformatics,Document search dashboard,,Use local CLI to review all PDBSN mentions,immediate,Now enabled by docs search
+TASK-010,WS-B,medium,planned,Data and Bioinformatics,Document search dashboard,,Use local CLI to review all Somalong and Madcore mentions,immediate,Now enabled by docs search
+TASK-011,WS-A,high,planned,Operations and Supply,PDBSN RUO vendor outreach,Final review of outreach package,Send RUO RFQ to peptide vendors,immediate,Use outreach folder and docx exports
+TASK-012,WS-A,high,planned,Quality and Compliance,Analytical lab outreach for LipoLong comparison,Sample packaging and comparator definition,Send analytical RFQ to external labs,immediate,Use RUO-only framing
+TASK-013,WS-D,medium,active,Data and Bioinformatics,Broad peptide literature expansion,,Keep literature-library and sources registry growing,ongoing,Not limited to Lipolong dossier
+TASK-014,WS-C,high,planned,Quality and Compliance,Official declaration card archive,Accessible FSA capture or PDF,Retry direct capture of the Madcore declaration card,near-term,Current environment timed out on pub.fsa retrieval
+TASK-015,WS-C,medium,planned,Quality and Compliance,Privacy-operator clarification note,Updated legal-regulatory master file,Resolve mixed operator wording on lipolong.ru privacy page,near-term,Keep seller and operator fields separate until clarified
+TASK-016,WS-A,critical,active,Operations and Supply,PDBSN China RFQ wave,Final PDBSN package folder,Keep QYAOBIO active and wait invoice then follow up TGpeptide and GenScript,immediate,QYAOBIO agreed in private outreach on 2026-04-29 and invoice is pending
+TASK-017,WS-A,critical,active,Quality and Compliance,LipoLong-PDBSN analytical RFQ wave,Final analytical package folder,Continue ChemPartner follow-up and launch second-wave outreach to WuXi Frontage Pharmaron and BioDuro,immediate,ChemPartner asked for region then went quiet and first-wave analytical response is still insufficient as of 2026-04-29
+TASK-018,WS-A,high,planned,Data and Bioinformatics,PDBSN feasibility note,Desk-based compatibility memo,Keep matrix-compatibility assumptions explicit before external testing,immediate,HA-rich matrix and methionine oxidation should stay in scope

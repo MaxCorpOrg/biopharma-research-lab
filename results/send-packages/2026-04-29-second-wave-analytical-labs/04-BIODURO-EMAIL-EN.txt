@@ -1,0 +1,61 @@
+To: hello@bioduro.com
+Company: BioDuro
+Recommended language: English
+Subject: RUO analytical RFQ - LipoLong vs PDBSN LC-MS/MS comparison
+
+Hello BioDuro Team,
+
+We would like to request a quotation for RUO analytical characterization of a sealed commercial cosmetic sample against a peptide comparator standard.
+
+Primary question:
+
+Does the commercial sample contain PDBSN (H-GLSVADLAESIMKNL-OH) or a related oxidized variant?
+
+Planned sample set:
+
+1. sealed commercial LipoLong
+2. PDBSN RUO reference standard
+3. optional Met(O)-PDBSN
+
+Requested analyses:
+
+1. targeted LC-MS/MS for PDBSN
+2. targeted LC-MS/MS for Met(O)-PDBSN
+3. untargeted peptide fingerprint
+4. HPLC/UPLC profile
+5. matrix characterization for HA, salts, pH, osmolality, and viscosity if feasible
+6. exclusion screen for deoxycholate and phosphatidylcholine if feasible
+
+We would like the comparison to include:
+
+- accurate mass
+- retention time
+- fragment pattern
+- confidence statement versus reference standard
+
+Important note:
+
+The sample should be treated as an HA-rich peptide matrix, and sample-preparation suitability should be evaluated accordingly.
+
+Please confirm:
+
+1. whether this scope is feasible in your laboratory
+2. required sample amount
+3. recommended sample format and shipping conditions
+4. estimated timeline
+5. estimated price
+6. expected report format
+
+Boundary:
+
+This request is for RUO analytical characterization only and not for clinical, veterinary, or human-use development.
+
+Best regards,
+
+Maxim Mikhaylov
+Authorized Representative / Project Coordinator
+on behalf of IP Klochkov Sergey Alexandrovich
+Saratov, Russian Federation
+INN: 645308371993
+OGRNIP: 324645700126476
+Email: max.corp.org@gmail.com

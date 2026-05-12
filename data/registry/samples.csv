@@ -1,0 +1,7 @@
+sample_id,name,program,sample_type,status,priority,owner,next_action,notes
+SMP-LIPO-001,LipoLong original sealed unit,peptides,commercial_original,planned,critical,Operations and Supply,Confirm acquisition source and lot metadata,Primary unknown sample for WS-A
+SMP-LIPO-REF-001,PDBSN reference standard,peptides,reference_standard,planned,critical,Data and Bioinformatics,Link to comparator panel and analytical brief,Reference for targeted comparison only
+SMP-LIPO-REF-002,Oxidized PDBSN comparator,peptides,reference_standard,planned,high,Data and Bioinformatics,Decide whether oxidized comparator is required in first pass,Supports oxidation-sensitive interpretation
+SMP-LIPO-REF-003,Scrambled PDBSN control,peptides,reference_standard,planned,medium,Translational Biology,Keep for specificity-oriented comparisons,Control comparator
+SMP-SOMA-001,Somalong original unit,growth-hormone-axis,commercial_original,planned,high,Operations and Supply,Confirm availability and label capture,Primary unknown sample for WS-B
+SMP-MADC-001,Madcore original unit,growth-hormone-axis,commercial_original,planned,high,Operations and Supply,Confirm availability and label capture,Linked branch sample for WS-B

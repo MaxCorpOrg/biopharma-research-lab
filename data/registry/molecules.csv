@@ -1,0 +1,13 @@
+molecule_id,name,program,molecule_class,target_axis,stage,evidence_score,safety_score,manufacturability_score,priority,owner,status,notes
+LAB-PEP-001,PDBSN,peptides,peptide,lipomodulation,triage,5,3,5,high,Translational Biology,active,Lead comparator candidate for LipoLong hypothesis
+LAB-PEP-002,Oxidized PDBSN,peptides,peptide,lipomodulation,triage,4,3,4,medium,Translational Biology,active,Comparator for oxidation-sensitive interpretation
+LAB-PEP-003,Scrambled PDBSN,peptides,peptide,control,triage,3,4,5,medium,Translational Biology,active,Sequence-order control comparator
+LAB-GH-001,AOD9604,growth-hormone-axis,peptide,gh_fragment_axis,triage,4,3,5,high,Scientific Direction,active,Fragment-class comparator for Somalong line
+LAB-GH-002,hGH 176-191,growth-hormone-axis,peptide,gh_fragment_axis,triage,4,3,5,high,Scientific Direction,active,Fragment comparator
+LAB-GH-003,hGH 177-191,growth-hormone-axis,peptide,gh_fragment_axis,triage,4,3,5,high,Scientific Direction,active,Fragment comparator
+LAB-GH-004,Ipamorelin,growth-hormone-axis,peptide,gh_secretagogue_axis,triage,3,2,5,medium,Scientific Direction,active,Secretagogue comparator
+LAB-GH-005,GHRP-6,growth-hormone-axis,peptide,gh_secretagogue_axis,triage,3,2,5,medium,Scientific Direction,active,Secretagogue comparator
+LAB-GH-006,Sermorelin,growth-hormone-axis,peptide,gh_secretagogue_axis,triage,3,2,4,medium,Scientific Direction,active,Secretagogue comparator
+LAB-GH-007,Somatrogon,growth-hormone-axis,protein,gh_receptor_axis,landscape,4,2,2,medium,Scientific Direction,active,Extended GH analog class reference
+LAB-GH-008,Somavaratan,growth-hormone-axis,protein,gh_receptor_axis,landscape,4,2,1,medium,Scientific Direction,active,Large GH-fusion class reference
+LAB-MD-001,Deoxycholate class,molecule-discovery,small_molecule,lipolysis_exclusion,screening,2,1,5,medium,Molecule Discovery,active,Used as exclusion comparator if needed
