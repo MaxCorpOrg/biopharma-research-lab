@@ -4,6 +4,7 @@ import argparse
 from pathlib import Path
 
 from .documents import search_documents
+from .lab import init_lab_case, load_lab_agent_roles, load_lab_workflow_steps
 from .paths import DOCS_ROOT
 from .registry import load_registry, search_registry
 from .scoring import score_record
@@ -58,6 +59,22 @@ def build_parser() -> argparse.ArgumentParser:
     sources_parser.add_argument("--query", default="", help="Optional keyword filter.")
 
     subparsers.add_parser("regulatory", help="Show regulatory artifact registry.")
+    subparsers.add_parser("lab-agents", help="Show the virtual laboratory staff registry.")
+    subparsers.add_parser("lab-workflow", help="Show the virtual laboratory handoff chain.")
+
+    init_case_parser = subparsers.add_parser(
+        "lab-init-case",
+        help="Create a new virtual laboratory case package.",
+    )
+    init_case_parser.add_argument("--case-id", required=True, help="Case identifier, e.g. CASE-001")
+    init_case_parser.add_argument("--title", required=True, help="Human-readable case title")
+    init_case_parser.add_argument("--program", required=True, help="Program or workstream label")
+    init_case_parser.add_argument("--question", required=True, help="Primary research question")
+    init_case_parser.add_argument(
+        "--output-root",
+        default="",
+        help="Optional output root instead of results/lab-cases",
+    )
 
     return parser
 
@@ -204,6 +221,51 @@ def cmd_regulatory() -> int:
     return 0
 
 
+def cmd_lab_agents() -> int:
+    for agent in load_lab_agent_roles():
+        print(
+            format_registry_record(
+                agent,
+                columns=("display_name", "discipline", "mission", "handoff_to"),
+                label="agent_id",
+            )
+        )
+    return 0
+
+
+def cmd_lab_workflow() -> int:
+    for step in load_lab_workflow_steps():
+        print(
+            format_registry_record(
+                step,
+                columns=("stage", "agent_id", "objective", "next_stage"),
+                label="step_id",
+            )
+        )
+    return 0
+
+
+def cmd_lab_init_case(
+    *,
+    case_id: str,
+    title: str,
+    program: str,
+    question: str,
+    output_root: str,
+) -> int:
+    case_dir, artifacts = init_lab_case(
+        case_id=case_id,
+        title=title,
+        program=program,
+        question=question,
+        output_root=Path(output_root).expanduser().resolve() if output_root else None,
+    )
+    print(f"case_dir={case_dir}")
+    for artifact in artifacts:
+        print(f"{artifact.path.name} | {artifact.description}")
+    return 0
+
+
 def main() -> int:
     parser = build_parser()
     args = parser.parse_args()
@@ -228,6 +290,18 @@ def main() -> int:
         return cmd_sources(args.query)
     if args.command == "regulatory":
         return cmd_regulatory()
+    if args.command == "lab-agents":
+        return cmd_lab_agents()
+    if args.command == "lab-workflow":
+        return cmd_lab_workflow()
+    if args.command == "lab-init-case":
+        return cmd_lab_init_case(
+            case_id=args.case_id,
+            title=args.title,
+            program=args.program,
+            question=args.question,
+            output_root=args.output_root,
+        )
 
     parser.error("Unknown command")
     return 2

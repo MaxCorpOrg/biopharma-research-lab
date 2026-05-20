@@ -1,0 +1,8 @@
+step_id,stage,agent_id,objective,primary_artifact,next_stage,safety_gate
+STEP-001,Intake,LAB-001,Bound the question and set the workstream,00-INTAKE-RU.md,Evidence Search,Reject manufacturing or human-use framing
+STEP-002,Evidence Search,LAB-002,Collect literature registry and dossier evidence,source bundle,Molecule and Route Review,Use primary and official sources first
+STEP-003,Molecule Review,LAB-003,Map identity formula hypotheses and analog class,identity note,Route Review,Do not invent unsupported molecular claims
+STEP-004,Route Review,LAB-004,Assess literature-reported route families at high level,route-family note,Analytical Planning,No operational synthesis instructions
+STEP-005,Analytical Planning,LAB-005,Define RUO analytical and comparator plan,01-TECHNICAL-ASSIGNMENT-RU.md,Dossier Review,No human-use or production execution
+STEP-006,Dossier Review,LAB-006,Reconcile official disclosures with claims,claim-proof note,Report Assembly,Mark unresolved legal and evidence gaps explicitly
+STEP-007,Report Assembly,LAB-007,Produce technical report preliminary answer and handoff,02-TECHNICAL-REPORT-RU.md,Done,Preserve uncertainty and source traceability
